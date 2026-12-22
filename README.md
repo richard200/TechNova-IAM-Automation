@@ -75,7 +75,7 @@ TechNova-IAM-Automation/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TechNova-IAM-Automation.git
+git clone https://github.com/richard200/TechNova-IAM-Automation.git
 ```
 
 Navigate into the project directory:
