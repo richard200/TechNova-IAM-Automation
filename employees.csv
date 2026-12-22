@@ -1,0 +1,15 @@
+first_name,last_name,email,department,job_title,status,access_group
+John,Anderson,john.anderson@technova.test,IT,IT Director,Active,APP-IT-Admins
+Sarah,Mitchell,sarah.mitchell@technova.test,IT,Security Analyst,Active,APP-Security-Analysts
+David,Thompson,david.thompson@technova.test,IT,System Administrator,Active,APP-System-Admins
+Emily,Carter,emily.carter@technova.test,HR,HR Manager,Active,APP-HR-Managers
+Michael,Johnson,michael.johnson@technova.test,HR,HR Specialist,Active,APP-HR-Staff
+Jessica,Williams,jessica.williams@technova.test,Finance,Finance Manager,Active,APP-Finance-Managers
+Daniel,Brown,daniel.brown@technova.test,Finance,Financial Analyst,Active,APP-Finance-Analysts
+Robert,Davis,robert.davis@technova.test,Engineering,Software Engineer,Active,APP-Developers
+Olivia,Wilson,olivia.wilson@technova.test,Engineering,Software Developer,Active,APP-Developers
+James,Miller,james.miller@technova.test,Engineering,DevOps Engineer,Active,APP-DevOps
+Sophia,Taylor,sophia.taylor@technova.test,Marketing,Marketing Manager,Active,APP-Marketing-Managers
+William,Moore,william.moore@technova.test,Marketing,Marketing Specialist,Active,APP-Marketing-Staff
+Test,Employee,test@technova.test,Marketing,Marketing Specialist,Inactive,
+Richard,Ngeti,richard.ngeti@technova.test,Engineering,DevOps Engineer,Active,APP-DevOps
